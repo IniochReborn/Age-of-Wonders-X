@@ -1,6 +1,6 @@
 # Age of Wonders X
 
-The definitive LAN multiplayer experience for Age of Wonders in 2026. • Groundbreaking engine overhaul • Major bug fixes • Custom campaign • Challenge mode
+The definitive multiplayer experience for Age of Wonders in 2026. • Groundbreaking engine overhaul • Major bug fixes • Custom campaign • Challenge mode
 
 **[Read the manual and changelog](https://aowx.org)** at AoWx.org.
 
